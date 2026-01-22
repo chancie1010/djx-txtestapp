@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": { "navigationBarTitleText": "登录" }
+    },
+    {
+      "path": "pages/gallery/gallery",
+      "style": { "navigationBarTitleText": "表情图库" }
+    },
+	{
+	  "path": "pages/detail/detail",
+	  "style": { "navigationBarTitleText": "图片简介" }
+	}
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F8F8F8"
+  }
+}
